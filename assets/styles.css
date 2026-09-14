@@ -1554,40 +1554,6 @@ footer {
   
 
 /* Gallery */
-.cs-eiken-button-container {
-  max-width: 75vw;
-  margin: 2.4rem auto 0;
-  padding: 0 1rem;
-  text-align: center;
-}
-
-.cs-eiken-button {
-  display: inline-block;
-  padding: 0.9rem 2.2rem;
-  background-color: #9a9a9a;
-  color: #fff !important;
-  font-family: "La Belle Aurore", cursive, "google";
-  font-size: 1.7rem;
-  text-decoration: none;
-  border-radius: 4px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-  -webkit-text-stroke: 1.2px #000;
-  text-stroke: 1.2px #000;
-  paint-order: stroke fill;
-  font-weight: bold;
-  transition: background-color 0.3s ease, transform 0.3s ease;
-}
-
-.cs-eiken-button:hover {
-  background-color: #8a8a8a;
-  color: #fff !important;
-  transform: translateY(-2px);
-}
-
-.cs-eiken-button-container + .home-gallery-container {
-  margin-top: 2.8rem;
-}
-
 .home-gallery-container {
   max-width: 75vw;
   width: 100%;
